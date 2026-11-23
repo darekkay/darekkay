@@ -38,7 +38,7 @@ Collecting hobbies is my hobby. I love traveling, climbing, making music, playin
 
 <!-- @begin-photography -->
 
-<img src="https://dariuszwinkler.com/photo/0200/0200-small.webp" alt="Red and purple firework next to a tower. Green and yellow smoke below the tower. The top of the tower is illuminated." />
+<img src="https://dariuszwinkler.com/photo/0202/0202-small.webp" alt="Waves hit the shore at night. They are illuminated by blue and red lights." />
 
 <!-- @end-photography -->
 
