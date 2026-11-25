@@ -38,7 +38,7 @@ Collecting hobbies is my hobby. I love traveling, climbing, making music, playin
 
 <!-- @begin-photography -->
 
-<img src="https://dariuszwinkler.com/photo/0202/0202-small.webp" alt="Waves hit the shore at night. They are illuminated by blue and red lights." />
+<img src="https://dariuszwinkler.com/photo/0203/0203-small.webp" alt="A cuboidal white lighthouse surrounded by dramatic clouds and rough see." />
 
 <!-- @end-photography -->
 
