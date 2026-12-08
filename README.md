@@ -38,7 +38,7 @@ Collecting hobbies is my hobby. I love traveling, climbing, making music, playin
 
 <!-- @begin-photography -->
 
-<img src="https://dariuszwinkler.com/photo/0204/0204-small.webp" alt="A person wearing an apron is standing at the end of a dark alley. The person is illuminated by the light coming from an open door. A big 'END' sign is visible on the back wall." />
+<img src="https://dariuszwinkler.com/photo/0205/0205-small.webp" alt="A person wearing sunglasses is looking out of a ferry. Their face is reflected in a window." />
 
 <!-- @end-photography -->
 
